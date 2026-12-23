@@ -2,7 +2,9 @@
 
 A slim, wall-mounted, 3D-printed peristaltic pump driven by a standard NEMA 17 stepper motor. It uses a 10 mm OD, 8 mm ID hose, common bearings and pins, and M3 screws in heat-set inserts.
 
-![Assembled pump](docs/images/assembled.png)
+![Animated exploded view of the pump](docs/images/exploded.gif)
+
+The front cover is drawn see-through so the inside shows. There is also a [full HD video](docs/exploded-view.mp4).
 
 > **Status:** the mechanical design is complete, but it has not been printed or tested yet. This repository does not contain ESP32 firmware yet.
 
@@ -13,6 +15,8 @@ The three hose rollers are also the planet gears of a 6:1 planetary gearbox. The
 | Assembled | Cut through the middle |
 |---|---|
 | ![Assembled pump](docs/images/assembled.png) | ![Section view](docs/images/section.png) |
+
+![Exploded view with part names](docs/images/exploded-labelled.jpg)
 
 ## Specifications
 
